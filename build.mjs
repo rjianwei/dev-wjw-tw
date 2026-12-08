@@ -56,6 +56,7 @@ const html = `<!doctype html>
       <h1>${esc(p.name)}</h1>
       <nav class="links" aria-label="Links">
         <a href="${esc(p.github)}" target="_blank" rel="noopener noreferrer">github/${esc(p.handle)}</a>
+        <a href="mailto:${esc(p.email)}">email</a>
       </nav>
     </header>
 

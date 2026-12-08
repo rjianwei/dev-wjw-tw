@@ -2,11 +2,12 @@
   "profile": {
     "name": "WJW",
     "handle": "rjianwei",
+    "email": "rjianwei@gmail.com",
     "domain": "dev.wjw.tw",
     "url": "https://dev.wjw.tw",
     "github": "https://github.com/rjianwei",
-    "bio": "Based in Taiwan. Testing and contributing Linux bring-up patches for Apple Silicon (M5 J704, M2 J413) and tinkering with small heterogeneous local inference setups.",
-    "updated": "2026-12-08"
+    "bio": "Based in Taiwan. Working on Linux bring-up for Apple Silicon (M5 J704 GPU, Touch ID, camera, DP/HDMI, S2R; M2 J413 ANE/sleep) and small heterogeneous local inference setups.",
+    "updated": "2026-12-09"
   },
   "log": [
     {
@@ -27,7 +28,7 @@
       "date": "2026-12-08",
       "ref": "joshuaswarren/omarchy-ane#304",
       "url": "https://github.com/joshuaswarren/omarchy-ane/issues/304#issuecomment-7516213294",
-      "note": "Plain M2 (J413 / T8112) ANE qualification run (ane_t6021, 20/20 smoke pass).",
+      "note": "Plain M2 (J413 / T8112) ANE qualification run — ane_t6021, 20/20 smoke pass (first passing T8112 run).",
       "kind": "report"
     },
     {
