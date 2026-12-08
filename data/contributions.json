@@ -1,0 +1,115 @@
+{
+  "profile": {
+    "name": "WJW",
+    "handle": "rjianwei",
+    "domain": "dev.wjw.tw",
+    "url": "https://dev.wjw.tw",
+    "github": "https://github.com/rjianwei",
+    "bio": "Based in Taiwan. Testing and contributing Linux bring-up patches for Apple Silicon (M5 J704, M2 J413) and tinkering with small heterogeneous local inference setups.",
+    "updated": "2026-12-08"
+  },
+  "log": [
+    {
+      "date": "2026-12-08",
+      "ref": "aurora-silicon/linux#1847",
+      "url": "https://github.com/aurora-silicon/linux/pull/1847#issuecomment-7522146486",
+      "note": "J704 (M5) board verification for &mcc 4-plane SLC activation and s2idle/deep resume.",
+      "kind": "tested-by"
+    },
+    {
+      "date": "2026-12-08",
+      "ref": "joshuaswarren/omarchy-mlx#1944",
+      "url": "https://github.com/joshuaswarren/omarchy-mlx/issues/1944",
+      "note": "Base M5 (J704 / G17G) Linux Borealis Vulkan correctness and Qwen3-4B benchmark logs.",
+      "kind": "report"
+    },
+    {
+      "date": "2026-12-08",
+      "ref": "joshuaswarren/omarchy-ane#304",
+      "url": "https://github.com/joshuaswarren/omarchy-ane/issues/304#issuecomment-7516213294",
+      "note": "Plain M2 (J413 / T8112) ANE qualification run (ane_t6021, 20/20 smoke pass).",
+      "kind": "report"
+    },
+    {
+      "date": "2026-12-08",
+      "ref": "aurora-silicon/linux#4210",
+      "url": "https://github.com/aurora-silicon/linux/issues/4210",
+      "note": "J413 (T8112, 13.5 OS stub) apple-sleep probe data point.",
+      "kind": "report"
+    },
+    {
+      "date": "2026-12-07",
+      "ref": "aurora-silicon/linux#3791",
+      "url": "https://github.com/aurora-silicon/linux/pull/3791",
+      "note": "arm64: dts: apple: t8142-j704: Enable SEP and suspend-to-RAM.",
+      "kind": "merged"
+    },
+    {
+      "date": "2026-12-02",
+      "ref": "aurora-silicon/linux#3935",
+      "url": "https://github.com/aurora-silicon/linux/pull/3935",
+      "note": "arm64: dts: apple: t8142-j704: Enable USB-C DisplayPort and HDMI audio.",
+      "kind": "merged"
+    },
+    {
+      "date": "2026-12-02",
+      "ref": "aurora-silicon/linux#3931",
+      "url": "https://github.com/aurora-silicon/linux/pull/3931",
+      "note": "arm64: dts: apple: t8142-j704: Enable FaceTime HD Camera and fix ISP DART0 S2R restore.",
+      "kind": "merged"
+    },
+    {
+      "date": "2026-12-02",
+      "ref": "aurora-silicon/linux#3923",
+      "url": "https://github.com/aurora-silicon/linux/pull/3923",
+      "note": "Bluetooth: hci_bcm4377: run FLR after sleep when bootstage is nonzero.",
+      "kind": "merged"
+    },
+    {
+      "date": "2026-12-02",
+      "ref": "aurora-silicon/linux#3867",
+      "url": "https://github.com/aurora-silicon/linux/pull/3867",
+      "note": "drm/apple: reinit fixed HDMI PHY and crossbar after deep sleep.",
+      "kind": "merged"
+    },
+    {
+      "date": "2026-12-02",
+      "ref": "aurora-silicon/linux#3823",
+      "url": "https://github.com/aurora-silicon/linux/pull/3823",
+      "note": "arm64: dts: apple: t8142-j704: Enable Touch ID sensor.",
+      "kind": "merged"
+    },
+    {
+      "date": "2026-12-02",
+      "ref": "aurora-silicon/linux#3782",
+      "url": "https://github.com/aurora-silicon/linux/pull/3782",
+      "note": "arm64: dts: apple: t8142-j704: Enable M5 GPU.",
+      "kind": "merged"
+    },
+    {
+      "date": "2026-12-02",
+      "ref": "omacom/omarchy-pkgs#4336",
+      "url": "https://github.com/omacom/omarchy-pkgs/pull/4336",
+      "note": "hyprland: fall back to ARGB8888/ABGR8888 on alpha-only primary planes.",
+      "kind": "open"
+    }
+  ],
+  "machines": [
+    {
+      "name": "MacBook Pro 14\" M5 (J704)",
+      "detail": "T8142 / G17G C0 running Omarchy Linux (aarch64) with Mesa Borealis; used for kernel DT/S2R, display, camera ISP, and Vulkan MLX testing."
+    },
+    {
+      "name": "MacBook Air 13\" M2 (J413)",
+      "detail": "T8112 / G14G B0 running Omarchy Linux (aarch64); used for ANE (ane_t6021), legacy 13.5 stub sleep testing, and Vulkan MLX."
+    },
+    {
+      "name": "DeskMini X600 (Ryzen 7 8700G)",
+      "detail": "Radeon 780M + XDNA 1 NPU (amdxdna) running Linux; hosts 64K Vulkan llama.cpp and a local NPU embedding service."
+    },
+    {
+      "name": "B550I + DeskMini X300 nodes",
+      "detail": "RTX 3060 12GB (CUDA), Ryzen 5700G, and 4750G hub running a small multi-node local inference router."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+:root {
+  --bg: #ffffff;
+  --text: #1c1f23;
+  --muted: #616a75;
+  --border: #e5e8ec;
+  --link: #0b5cad;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111317;
+    --text: #dfe3e8;
+    --muted: #8b949e;
+    --border: #242931;
+    --link: #79b8ff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 15.5px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 3.5rem 1.25rem 4rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+h1 {
+  font-size: 1.25rem;
+  font-weight: 650;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.links {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+  font-family: var(--mono);
+}
+
+.links a {
+  color: var(--muted);
+}
+
+.links a:hover {
+  color: var(--text);
+}
+
+.bio {
+  margin: 0 0 2.5rem;
+  color: var(--muted);
+}
+
+h2 {
+  font-size: 0.82rem;
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  font-weight: 600;
+  margin: 2.4rem 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+
+ul.log {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul.log li {
+  display: grid;
+  grid-template-columns: 6.4rem 1fr;
+  gap: 0.2rem 1rem;
+  padding: 0.55rem 0;
+}
+
+.date {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  color: var(--muted);
+  padding-top: 0.14rem;
+}
+
+.entry-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.ref {
+  font-family: var(--mono);
+  font-size: 0.87rem;
+}
+
+.kind {
+  font-family: var(--mono);
+  font-size: 0.76rem;
+  color: var(--muted);
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-top: 0.1rem;
+}
+
+ul.machines {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+ul.machines li {
+  padding: 0.5rem 0;
+}
+
+ul.machines strong {
+  font-weight: 600;
+}
+
+ul.machines .detail {
+  display: block;
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-top: 0.1rem;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--muted);
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 540px) {
+  ul.log li {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
+}
