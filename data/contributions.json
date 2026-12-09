@@ -18,10 +18,10 @@
       "kind": "tested-by"
     },
     {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "ref": "joshuaswarren/omarchy-mlx#1944",
       "url": "https://github.com/joshuaswarren/omarchy-mlx/issues/1944",
-      "note": "Base M5 (J704 / G17G) Linux Borealis Vulkan correctness and Qwen3-4B benchmark logs.",
+      "note": "Base M5 (J704 / G17G) Linux Borealis Vulkan correctness (6/6) and Qwen3-4B steady-state decode (-g 512: 51.6 tok/s, 0 RPM fan).",
       "kind": "report"
     },
     {
