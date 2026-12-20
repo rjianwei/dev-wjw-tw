@@ -12,12 +12,13 @@ node build.mjs
 
 Generated static output is written to `dist/`.
 
-## Cloudflare Pages Settings
+## Cloudflare Workers Deployment
 
-- **Framework preset**: None
+Configured via `wrangler.jsonc` and auto-deployed from `main` using Cloudflare Workers Builds:
+
 - **Build command**: `node build.mjs`
-- **Build output directory**: `dist`
-- **Custom domain**: `dev.wjw.tw`
+- **Assets directory**: `./dist` (`not_found_handling: "404-page"`)
+- **Custom domain**: `dev.wjw.tw` (`workers_dev: false`, `preview_urls: false`)
 
 ## Updating Content
 

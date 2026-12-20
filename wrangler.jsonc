@@ -14,6 +14,7 @@
     "command": "node build.mjs"
   },
   "assets": {
-    "directory": "./dist"
+    "directory": "./dist",
+    "not_found_handling": "404-page"
   }
 }
