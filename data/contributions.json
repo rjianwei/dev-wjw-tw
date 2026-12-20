@@ -7,15 +7,29 @@
     "url": "https://dev.wjw.tw",
     "github": "https://github.com/rjianwei",
     "bio": "Based in Taiwan. Working on Linux bring-up for Apple Silicon (M5 J704 GPU, Touch ID, camera, DP/HDMI, S2R; M2 J413 ANE/sleep) and small heterogeneous local inference setups.",
-    "updated": "2026-12-09"
+    "updated": "2026-12-20"
   },
   "log": [
     {
-      "date": "2026-12-08",
-      "ref": "aurora-silicon/linux#1847",
-      "url": "https://github.com/aurora-silicon/linux/pull/1847#issuecomment-7522146486",
-      "note": "J704 (M5) board verification for &mcc 4-plane SLC activation and s2idle/deep resume.",
-      "kind": "tested-by"
+      "date": "2026-12-20",
+      "ref": "joshuaswarren/omarchy-ane#869",
+      "url": "https://github.com/joshuaswarren/omarchy-ane/issues/869",
+      "note": "Plain M2 (J413 / T8112, 27.2 stub) in-tree ane_t6021 ABI-3 mismatch and omarchy-ane-check report; led to merged fix #882.",
+      "kind": "report"
+    },
+    {
+      "date": "2026-12-20",
+      "ref": "aurora-silicon/omarchy-aurora#10",
+      "url": "https://github.com/aurora-silicon/omarchy-aurora/issues/10",
+      "note": "J704 (M5) upgrade, overlay dependency, and clean-audio verification; closed completed via merged PR #81.",
+      "kind": "report"
+    },
+    {
+      "date": "2026-12-18",
+      "ref": "aurora-silicon/hardware-validation#267",
+      "url": "https://github.com/aurora-silicon/hardware-validation/pull/267",
+      "note": "j704: refresh 20 verified cells on rtb-1 b06c27f1 / aura 1.0.0b23.",
+      "kind": "merged"
     },
     {
       "date": "2026-12-09",
@@ -23,6 +37,13 @@
       "url": "https://github.com/joshuaswarren/omarchy-mlx/issues/1944",
       "note": "Base M5 (J704 / G17G) Linux Borealis Vulkan correctness (6/6) and Qwen3-4B steady-state decode (-g 512: 51.6 tok/s, 0 RPM fan).",
       "kind": "report"
+    },
+    {
+      "date": "2026-12-08",
+      "ref": "aurora-silicon/linux#1847",
+      "url": "https://github.com/aurora-silicon/linux/pull/1847#issuecomment-7522146486",
+      "note": "J704 (M5) board verification for &mcc 4-plane SLC activation and s2idle/deep resume.",
+      "kind": "tested-by"
     },
     {
       "date": "2026-12-08",
@@ -102,7 +123,7 @@
     },
     {
       "name": "MacBook Air 13\" M2 (J413)",
-      "detail": "T8112 / G14G B0 running Omarchy Linux (aarch64); used for ANE (ane_t6021), legacy 13.5 stub sleep testing, and Vulkan MLX."
+      "detail": "T8112 / G14G B0 running Omarchy Linux (aarch64, 27.2 stub); used for deep S2R, in-tree ANE (ane_t6021), and Vulkan MLX testing."
     },
     {
       "name": "DeskMini X600 (Ryzen 7 8700G)",
