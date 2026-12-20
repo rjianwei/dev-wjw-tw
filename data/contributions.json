@@ -6,7 +6,7 @@
     "domain": "dev.wjw.tw",
     "url": "https://dev.wjw.tw",
     "github": "https://github.com/rjianwei",
-    "bio": "Based in Taiwan. Working on Linux bring-up for Apple Silicon (M5 J704 GPU, Touch ID, camera, DP/HDMI, S2R; M2 J413 ANE/sleep) and small heterogeneous local inference setups.",
+    "bio": "Based in Taiwan. Working on Linux bring-up for Apple Silicon (M5 J704 GPU, Touch ID, camera, DP/HDMI, S2R; M2 J413 S2R/ANE) and small heterogeneous local inference setups.",
     "updated": "2026-12-20"
   },
   "log": [
@@ -114,6 +114,13 @@
       "url": "https://github.com/omacom/omarchy-pkgs/pull/4336",
       "note": "hyprland: fall back to ARGB8888/ABGR8888 on alpha-only primary planes.",
       "kind": "open"
+    },
+    {
+      "date": "2026-12-01",
+      "ref": "aurora-silicon/linux#3647",
+      "url": "https://github.com/aurora-silicon/linux/pull/3647",
+      "note": "soc: apple: sleep: T8112 (M2) suspend-to-RAM, enabled on J413 (18 authored commits from #3371: sleep-t8112, AICv2, SMC, DCP/DART, ACIO).",
+      "kind": "merged"
     }
   ],
   "machines": [
